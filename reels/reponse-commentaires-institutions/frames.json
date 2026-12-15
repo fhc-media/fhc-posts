@@ -1,0 +1,78 @@
+{
+ "frames": [
+  {
+   "comment": "Possible de faire des comparaisons entre quelques institutions halal au Canada ?",
+   "title": "Comparer des institutions <mark>halal</mark> ?<br>3 critères",
+   "pose": "smile",
+   "cmtop": 240,
+   "cmsize": 42,
+   "ttop": 600,
+   "tsize": 78,
+   "mtop": 1060,
+   "hl": "La grille à garder 👇",
+   "htop": 1250,
+   "disc": "Information générale à but éducatif, pas un avis financier ou religieux personnalisé. Aucune institution n'est recommandée."
+  },
+  {
+   "comment": "Possible de faire des comparaisons entre quelques institutions halal au Canada ?",
+   "step": "ÉTAPE 1 / 3",
+   "title": "Le comité de <mark>conformité</mark> (Sharia)",
+   "scene": "mosque",
+   "ctop": 790,
+   "ch": 440,
+   "hl": "Qui certifie ? Indépendant ?",
+   "htop": 1260,
+   "cmsize": 30,
+   "cmtop": 210,
+   "ttop": 520,
+   "tsize": 70,
+   "steptop": 450,
+   "mtop": 430
+  },
+  {
+   "comment": "Possible de faire des comparaisons entre quelques institutions halal au Canada ?",
+   "step": "ÉTAPE 2 / 3",
+   "title": "Tous les <mark>frais</mark>, pas juste un",
+   "scene": "money",
+   "ctop": 790,
+   "ch": 440,
+   "hl": "Gestion + transactions + compte",
+   "htop": 1260,
+   "cmsize": 30,
+   "cmtop": 210,
+   "ttop": 520,
+   "tsize": 70,
+   "steptop": 450,
+   "mtop": 430
+  },
+  {
+   "comment": "Possible de faire des comparaisons entre quelques institutions halal au Canada ?",
+   "step": "ÉTAPE 3 / 3",
+   "title": "Les <mark>produits</mark> et l'encadrement",
+   "scene": "shield",
+   "ctop": 790,
+   "ch": 440,
+   "hl": "Inscrite auprès de ta province ?",
+   "htop": 1260,
+   "cmsize": 30,
+   "cmtop": 210,
+   "ttop": 520,
+   "tsize": 70,
+   "steptop": 450,
+   "mtop": 430
+  },
+  {
+   "comment": "Possible de faire des comparaisons entre quelques institutions halal au Canada ?",
+   "title": "Quel critère compte le <mark>plus</mark> pour toi ?",
+   "pose": "smile",
+   "cmsize": 30,
+   "cmtop": 210,
+   "ttop": 560,
+   "tsize": 80,
+   "mtop": 520,
+   "cta": "Écris 1, 2 ou 3 en commentaire 👇<small>Enregistre ce Reel pour comparer</small>",
+   "ctatop": 1000,
+   "disc": "Information générale à but éducatif, pas un avis financier ou religieux personnalisé. Aucune institution n'est recommandée."
+  }
+ ]
+}
