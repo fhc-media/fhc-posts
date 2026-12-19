@@ -1,0 +1,68 @@
+{
+  "title": "Maison sans <mark>intérêt</mark> :\nla Murabaha",
+  "tsize": 36,
+  "subtitle": "Acheter autrement, sans prêt à intérêt.",
+  "rows": [
+    {
+      "h": 1,
+      "panels": [
+        {
+          "scene": "house",
+          "cap": "1. Tu choisis la maison que tu veux acheter.",
+          "hl": "Ton projet"
+        },
+        {
+          "scene": "money",
+          "cap": "2. L'institution l'achète : elle en devient propriétaire.",
+          "hl": "Achat réel"
+        },
+        {
+          "tone": "navy",
+          "icon": "🤝",
+          "isize": 44,
+          "center": true,
+          "title": "3. Elle te la revend",
+          "stat": null,
+          "text": "Avec une marge fixée dès le départ.",
+          "hl": "Prix connu"
+        },
+        {
+          "scene": "bills",
+          "cap": "Tu paies par versements, sans intérêt.",
+          "hl": "Marge connue"
+        }
+      ]
+    },
+    {
+      "h": 1,
+      "inset": 52,
+      "panels": [
+        {
+          "tone": "light",
+          "warn": true,
+          "icon": "⚠️",
+          "isize": 44,
+          "center": true,
+          "title": "Compare le coût total",
+          "text": "La marge n'est pas gratuite : fais les calculs."
+        },
+        {
+          "tone": "navy",
+          "icon": "📜",
+          "isize": 44,
+          "center": true,
+          "title": "Contrat validé",
+          "text": "Fais-le valider par un comité de conformité."
+        },
+        {
+          "scene": "family",
+          "q": "Une maison sans intérêt, tu y songes&nbsp;?",
+          "cm": "Dis-le en commentaire&nbsp;!"
+        }
+      ]
+    }
+  ],
+  "slug": "murabaha-maison",
+  "pose": "think",
+  "sub_top": 222
+}

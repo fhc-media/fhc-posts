@@ -1,0 +1,51 @@
+{
+  "title": "5 réflexes d'épargne\nqui <mark>changent tout</mark>",
+  "tsize": 36,
+  "subtitle": "La constance bat le montant.",
+  "pose": "smile",
+  "rows": [
+    {
+      "h": 1,
+      "panels": [
+        {
+          "scene": "money",
+          "cap": "1. Paie-toi d'abord, le jour de paie.",
+          "hl": "Virement automatique"
+        },
+        {
+          "scene": "shield",
+          "cap": "2. Bâtis ton fonds d'urgence.",
+          "hl": "3 à 6 mois"
+        },
+        {
+          "scene": "desk",
+          "cap": "3. Suis ton budget, dollar par dollar.",
+          "hl": "Sache où tu vas"
+        }
+      ]
+    },
+    {
+      "h": 1,
+      "inset": 52,
+      "panels": [
+        {
+          "scene": "bills",
+          "cap": "4. Élimine d'abord les dettes à intérêt.",
+          "hl": "Priorité"
+        },
+        {
+          "scene": "stocks",
+          "cap": "5. Investis halal, régulièrement.",
+          "hl": "Même 25 $ par paie"
+        },
+        {
+          "scene": "family",
+          "q": "Lequel te manque le plus&nbsp;?",
+          "cm": "Dis-le en commentaire&nbsp;!"
+        }
+      ]
+    }
+  ],
+  "slug": "5-reflexes-epargne",
+  "sub_top": 222
+}

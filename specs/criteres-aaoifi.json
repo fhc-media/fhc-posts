@@ -1,0 +1,72 @@
+{
+  "title": "3 critères pour qu'une\naction soit <mark>halal</mark>",
+  "tsize": 36,
+  "subtitle": "Les seuils de la norme AAOIFI.",
+  "rows": [
+    {
+      "h": 1,
+      "panels": [
+        {
+          "scene": "stocks",
+          "cap": "Avant d'acheter une action, vérifie 3&nbsp;ratios.",
+          "hl": "Norme AAOIFI"
+        },
+        {
+          "tone": "navy",
+          "icon": "🏦",
+          "isize": 44,
+          "center": true,
+          "title": "1. Dette",
+          "stat": "&lt; 30&nbsp;%",
+          "text": "de la capitalisation boursière."
+        },
+        {
+          "tone": "navy",
+          "icon": "💵",
+          "isize": 44,
+          "center": true,
+          "title": "2. Intérêts",
+          "stat": "&lt; 30&nbsp;%",
+          "text": "Titres à intérêt et liquidités."
+        },
+        {
+          "tone": "navy",
+          "icon": "🚫",
+          "isize": 44,
+          "center": true,
+          "title": "3. Revenus impurs",
+          "stat": "&lt; 5&nbsp;%",
+          "text": "Revenus non conformes."
+        }
+      ]
+    },
+    {
+      "h": 1,
+      "inset": 52,
+      "panels": [
+        {
+          "scene": "city",
+          "cap": "Le secteur doit déjà être permis : pas d'alcool, de jeu ni d'intérêt.",
+          "hl": "Étape zéro"
+        },
+        {
+          "tone": "light",
+          "warn": true,
+          "icon": "⚠️",
+          "isize": 44,
+          "center": true,
+          "title": "Les comités diffèrent",
+          "text": "Vérifie toujours la source avant d'investir."
+        },
+        {
+          "scene": "thinker",
+          "q": "Quelle action vérifies-tu en premier&nbsp;?",
+          "cm": "Dis-le en commentaire&nbsp;!"
+        }
+      ]
+    }
+  ],
+  "slug": "criteres-aaoifi",
+  "pose": "think",
+  "sub_top": 222
+}
